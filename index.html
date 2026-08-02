@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SkillGap AI</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>SkillGap AI</h1>
+        <p>Find your skill gaps and build your career roadmap</p>
+    </header>
+
+    <main>
+
+        <section class="card">
+
+            <h2>Skill Gap Analyzer</h2>
+
+            <label for="jobRole">Select your target job role</label>
+
+            <select id="jobRole">
+                <option value="">-- Select Role --</option>
+                <option value="frontend">Frontend Developer</option>
+                <option value="backend">Backend Developer</option>
+                <option value="fullstack">Full Stack Developer</option>
+                <option value="data">Data Scientist</option>
+                <option value="aiml">AI/ML Engineer</option>
+            </select>
+
+            <label for="skills">
+                Enter your current skills
+            </label>
+
+            <input
+                type="text"
+                id="skills"
+                placeholder="Example: HTML, CSS, JavaScript"
+            >
+
+            <button onclick="analyzeSkills()">
+                Analyze My Skills
+            </button>
+
+        </section>
+
+
+        <section id="results" class="results hidden">
+
+            <div class="result-card">
+
+                <h2>📊 Skill Gap Analysis</h2>
+
+                <p>
+                    <strong>Your Skills:</strong>
+                </p>
+
+                <ul id="currentSkills"></ul>
+
+                <p>
+                    <strong>Skills You Need:</strong>
+                </p>
+
+                <ul id="missingSkills"></ul>
+
+            </div>
+
+
+            <div class="result-card">
+
+                <h2>🗺️ Learning Roadmap</h2>
+
+                <div id="roadmap"></div>
+
+            </div>
+
+
+            <div class="result-card">
+
+                <h2>🚀 Recommended Projects</h2>
+
+                <ul id="projects"></ul>
+
+            </div>
+
+
+            <div class="result-card">
+
+                <h2>🎯 Interview Questions</h2>
+
+                <ul id="interviewQuestions"></ul>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            Built with ❤️ using HTML, CSS and JavaScript
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
